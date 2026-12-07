@@ -1,0 +1,10 @@
+## Interface: 120107
+## Title: Orden
+## Title-ruRU: Орден
+## Notes: Replaces the word "guild" (Гильдия) with "Орден" in the Russian UI and adds the /орден guild chat command.
+## Notes-ruRU: Заменяет слово «Гильдия» на «Орден» в интерфейсе и добавляет команду /орден для чата гильдии.
+## Author: Teimuraz
+## Version: 0.0.1
+## SavedVariables: OrdenDB
+
+Orden.lua
